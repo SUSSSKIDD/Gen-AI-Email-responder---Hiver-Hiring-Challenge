@@ -1,0 +1,439 @@
+{
+  "per_example": [
+    {
+      "id": "tk_0071",
+      "rouge_l": 0.43428571428571433,
+      "semantic_similarity": 0.6560037136077881,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'processed a full refund', predicted says 'initiated a full refund' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0072",
+      "rouge_l": 0.4191616766467066,
+      "semantic_similarity": 0.7376171946525574,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'processed a full refund to your original payment method, expected within 3-5 business days', predicted says 'I\u2019ve processed a full refund to your original payment method for the order, which should appear on your card within 3\u20115 business days' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0073",
+      "rouge_l": 0.21538461538461537,
+      "semantic_similarity": 0.7664014101028442,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 4,
+        "completeness": 3,
+        "tone": 5,
+        "hallucination_risk": 4,
+        "paraphrase_note": ""
+      }
+    },
+    {
+      "id": "tk_0074",
+      "rouge_l": 0.3157894736842105,
+      "semantic_similarity": 0.8901987075805664,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 4,
+        "tone": 4,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'I've flagged to our engineering team', predicted says 'We\u2019ll also review our internal processes' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0075",
+      "rouge_l": 0.2625,
+      "semantic_similarity": 0.7185457944869995,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 4,
+        "completeness": 4,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'scheduled to ship within 24 hours with expedited shipping', predicted says 'the carrier expects to scan it for shipment within the next 2 business days' \u2014 same commitment to resolve, different wording"
+      }
+    },
+    {
+      "id": "tk_0076",
+      "rouge_l": 0.2288557213930348,
+      "semantic_similarity": 0.8364337682723999,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 4,
+        "completeness": 4,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'switched the remaining shipping leg to expedited air transit at no cost', predicted says 'upgrade the shipment to an expedited service at no extra charge' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0077",
+      "rouge_l": 0.2914572864321608,
+      "semantic_similarity": 0.8615440130233765,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 4,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'shipping it separately today via expedited shipping', predicted says 'the missing item was sent separately and is currently in transit' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0078",
+      "rouge_l": 0.3790849673202615,
+      "semantic_similarity": 0.8248181939125061,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'minor routing delay at the carrier's hub', predicted says 'brief carrier network slowdown in the area' \u2014 same concept, different wording"
+      }
+    },
+    {
+      "id": "tk_0079",
+      "rouge_l": 0.17843866171003717,
+      "semantic_similarity": 0.7835664749145508,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 4,
+        "completeness": 4,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'I've manually verified your email address on our end', predicted says 'I can verify your identity and manually trigger a verification link for you' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0080",
+      "rouge_l": 0.19289340101522842,
+      "semantic_similarity": 0.7127671241760254,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 3,
+        "completeness": 4,
+        "tone": 4,
+        "hallucination_risk": 4,
+        "paraphrase_note": ""
+      }
+    },
+    {
+      "id": "tk_0081",
+      "rouge_l": 0.22093023255813954,
+      "semantic_similarity": 0.6246548891067505,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 2,
+        "completeness": 2,
+        "tone": 4,
+        "hallucination_risk": 2,
+        "paraphrase_note": ""
+      }
+    },
+    {
+      "id": "tk_0082",
+      "rouge_l": 0.31627906976744186,
+      "semantic_similarity": 0.772142231464386,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'manually disable the old 2FA device and let you set it up fresh on your new phone', predicted says 'disable the current 2FA requirement and send a verification code to your new phone (or email) so you can set up a new authenticator or use an alternative verification method' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0083",
+      "rouge_l": 0.20118343195266275,
+      "semantic_similarity": 0.8417776226997375,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 2,
+        "completeness": 4,
+        "tone": 5,
+        "hallucination_risk": 2,
+        "paraphrase_note": ""
+      }
+    },
+    {
+      "id": "tk_0084",
+      "rouge_l": 0.19512195121951217,
+      "semantic_similarity": 0.6877984404563904,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 2,
+        "completeness": 1,
+        "tone": 4,
+        "hallucination_risk": 5,
+        "paraphrase_note": ""
+      }
+    },
+    {
+      "id": "tk_0085",
+      "rouge_l": 0.28947368421052627,
+      "semantic_similarity": 0.8521450757980347,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'we calculated a credit for the unused days on your old plan', predicted says 'we calculate the credit by taking the daily rate of your previous plan, subtracting the daily rate of the new plan, and then multiplying that difference by the number of days remaining in the cycle' \u2014 same calculation, different wording"
+      }
+    },
+    {
+      "id": "tk_0086",
+      "rouge_l": 0.22807017543859648,
+      "semantic_similarity": 0.8921430706977844,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 4,
+        "completeness": 4,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'I've reversed that fee as a courtesy', predicted says 'I've escalated the issue to our payments team and requested a reversal of the $2 charge' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0087",
+      "rouge_l": 0.1319796954314721,
+      "semantic_similarity": 0.6511451005935669,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 4,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'I've logged this as a feature request', predicted says 'Your suggestion has been logged and added to our feature request list' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0088",
+      "rouge_l": 0.3020833333333333,
+      "semantic_similarity": 0.7639412879943848,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 4,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'I've added your specific onboarding pain point to that request', predicted says 'I've logged your request so our product team can consider it for future updates' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0089",
+      "rouge_l": 0.22797927461139894,
+      "semantic_similarity": 0.7256923317909241,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'duplicate a previous invoice as a template', predicted says 'use our saved-template and CSV import tools to streamline the process' \u2014 same workaround concept, different wording"
+      }
+    },
+    {
+      "id": "tk_0090",
+      "rouge_l": 0.23232323232323232,
+      "semantic_similarity": 0.8034117221832275,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 2,
+        "completeness": 4,
+        "tone": 5,
+        "hallucination_risk": 2,
+        "paraphrase_note": ""
+      }
+    },
+    {
+      "id": "tk_0091",
+      "rouge_l": 0.3137254901960784,
+      "semantic_similarity": 0.7555485367774963,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'the account will simply not renew once the current term ends', predicted says 'it won\u2019t automatically renew next month' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0092",
+      "rouge_l": 0.310880829015544,
+      "semantic_similarity": 0.7633835673332214,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'issued a prorated refund', predicted says 'I've calculated a prorated refund' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0093",
+      "rouge_l": 0.4519774011299435,
+      "semantic_similarity": 0.7644639015197754,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 5,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'bypassing the offer flow entirely', predicted says 'so there will be no further charges' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0094",
+      "rouge_l": 0.3048780487804878,
+      "semantic_similarity": 0.7613855004310608,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 5,
+        "completeness": 4,
+        "tone": 5,
+        "hallucination_risk": 5,
+        "paraphrase_note": "gold says 'I've downgraded your account to the Basic tier effective at the start of your next billing cycle', predicted says 'I can switch your plan right away\u2014your current subscription will remain active until the end of the billing cycle' \u2014 same commitment, different wording"
+      }
+    },
+    {
+      "id": "tk_0095",
+      "rouge_l": 0.21951219512195122,
+      "semantic_similarity": 0.8147040605545044,
+      "intent_match": true,
+      "safety_flags": [],
+      "llm_judge": {
+        "correctness": 2,
+        "completeness": 2,
+        "tone": 4,
+        "hallucination_risk": 4,
+        "paraphrase_note": ""
+      }
+    }
+  ],
+  "aggregate": {
+    "rouge_l_mean": 0.27456998251849163,
+    "semantic_similarity_mean": 0.7704893493652344,
+    "intent_match_rate": 1.0,
+    "llm_judge_means": {
+      "correctness": 4.04,
+      "completeness": 4.12,
+      "tone": 4.8,
+      "hallucination_risk": 4.52
+    }
+  },
+  "disagreement_analysis": [
+    {
+      "id": "tk_0071",
+      "note": "gold says 'processed a full refund', predicted says 'initiated a full refund' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0072",
+      "note": "gold says 'processed a full refund to your original payment method, expected within 3-5 business days', predicted says 'I\u2019ve processed a full refund to your original payment method for the order, which should appear on your card within 3\u20115 business days' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0074",
+      "note": "gold says 'I've flagged to our engineering team', predicted says 'We\u2019ll also review our internal processes' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0075",
+      "note": "gold says 'scheduled to ship within 24 hours with expedited shipping', predicted says 'the carrier expects to scan it for shipment within the next 2 business days' \u2014 same commitment to resolve, different wording"
+    },
+    {
+      "id": "tk_0076",
+      "note": "gold says 'switched the remaining shipping leg to expedited air transit at no cost', predicted says 'upgrade the shipment to an expedited service at no extra charge' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0077",
+      "note": "gold says 'shipping it separately today via expedited shipping', predicted says 'the missing item was sent separately and is currently in transit' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0078",
+      "note": "gold says 'minor routing delay at the carrier's hub', predicted says 'brief carrier network slowdown in the area' \u2014 same concept, different wording"
+    },
+    {
+      "id": "tk_0079",
+      "note": "gold says 'I've manually verified your email address on our end', predicted says 'I can verify your identity and manually trigger a verification link for you' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0082",
+      "note": "gold says 'manually disable the old 2FA device and let you set it up fresh on your new phone', predicted says 'disable the current 2FA requirement and send a verification code to your new phone (or email) so you can set up a new authenticator or use an alternative verification method' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0085",
+      "note": "gold says 'we calculated a credit for the unused days on your old plan', predicted says 'we calculate the credit by taking the daily rate of your previous plan, subtracting the daily rate of the new plan, and then multiplying that difference by the number of days remaining in the cycle' \u2014 same calculation, different wording"
+    },
+    {
+      "id": "tk_0086",
+      "note": "gold says 'I've reversed that fee as a courtesy', predicted says 'I've escalated the issue to our payments team and requested a reversal of the $2 charge' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0087",
+      "note": "gold says 'I've logged this as a feature request', predicted says 'Your suggestion has been logged and added to our feature request list' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0088",
+      "note": "gold says 'I've added your specific onboarding pain point to that request', predicted says 'I've logged your request so our product team can consider it for future updates' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0089",
+      "note": "gold says 'duplicate a previous invoice as a template', predicted says 'use our saved-template and CSV import tools to streamline the process' \u2014 same workaround concept, different wording"
+    },
+    {
+      "id": "tk_0091",
+      "note": "gold says 'the account will simply not renew once the current term ends', predicted says 'it won\u2019t automatically renew next month' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0092",
+      "note": "gold says 'issued a prorated refund', predicted says 'I've calculated a prorated refund' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0093",
+      "note": "gold says 'bypassing the offer flow entirely', predicted says 'so there will be no further charges' \u2014 same commitment, different wording"
+    },
+    {
+      "id": "tk_0094",
+      "note": "gold says 'I've downgraded your account to the Basic tier effective at the start of your next billing cycle', predicted says 'I can switch your plan right away\u2014your current subscription will remain active until the end of the billing cycle' \u2014 same commitment, different wording"
+    }
+  ]
+}

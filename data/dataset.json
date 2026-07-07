@@ -1,0 +1,1502 @@
+[
+    {
+        "id": "tk_0001",
+        "split": "train",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "Refund needed for damaged blender",
+            "body": "The blender I ordered (order #48213) arrived with a cracked base and won't seal properly. I'd like a full refund rather than a replacement since I no longer trust the build quality. Please let me know the next steps.",
+            "tone": "neutral"
+        },
+        "agent_reply": "I'm sorry the blender arrived damaged, that's not the experience we want for you. I've processed a full refund to your original payment method for order #48213, which should post within 3-5 business days. You don't need to return the damaged unit; please dispose of it safely. Thank you for your patience, and let us know if the refund doesn't appear by early next week.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0002",
+        "split": "train",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "still waiting on my money back???",
+            "body": "i returned the shoes almost 3 weeks ago and your tracking shows it was delivered to your warehouse but i still dont see a refund on my card this is ridiculous i need this sorted asap",
+            "tone": "angry"
+        },
+        "agent_reply": "I completely understand your frustration waiting three weeks with no resolution, and I apologize for the delay. I've located your returned item in our warehouse system and confirmed it was received on the date your tracking shows, so I've issued your refund immediately. You should see the funds back on your card within 2-3 business days, and I'll personally follow up with a confirmation email once it clears. Thank you for your patience through this.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0003",
+        "split": "train",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "Requesting refund - wrong item sent",
+            "body": "I ordered a size medium navy jacket but received a small black one instead. This is order #77129. Could you please refund me since the correct size isn't in stock anymore?",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you for letting us know, and I apologize for the mix-up with order #77129. Since the correct size is currently unavailable, I've gone ahead and issued a full refund to your original payment method, which will arrive within 3-5 business days. Please keep the jacket you received or donate it, no return is necessary on our end. We appreciate your understanding and hope to serve you better next time.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0004",
+        "split": "train",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "Subscription charged after cancellation, want refund",
+            "body": "I cancelled my premium subscription on the 2nd but was still charged $29.99 on the 5th. I have a screenshot of the cancellation confirmation. I'd like this charge reversed as soon as possible.",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm sorry for the billing error, this looks like your cancellation didn't sync with our billing cycle in time to stop the charge. I've verified your cancellation date and refunded the $29.99 charge in full, which should appear on your statement within 3-5 business days. I've also confirmed your account shows no active subscription going forward, so you won't be billed again. Thanks for flagging this and for the screenshot, it helped us resolve it quickly.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0005",
+        "split": "train",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "want money back",
+            "body": "the course wasnt what i expected honestly not sure what i even wanted from it but it wasnt useful can i get a refund",
+            "tone": "confused"
+        },
+        "agent_reply": "Thanks for reaching out, and I'm sorry the course didn't meet your expectations. Since you're within our 14-day satisfaction window, I'd be happy to process a refund, could you confirm the email or order number used at purchase so I can locate your account? In the meantime, if there's a specific topic or skill level you were hoping to find, I'm glad to recommend a better-suited course as an alternative to a refund. Just let me know which direction you'd prefer.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0006",
+        "split": "train",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "Double charged for one order",
+            "body": "Hello, I noticed two identical charges of $54.20 on my card for what should have been a single purchase, order #90144. Could you please look into this and refund the duplicate charge?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for catching this, I've reviewed order #90144 and confirmed it was indeed billed twice due to a processing glitch. I've refunded the duplicate charge of $54.20 to your card, and you should see it credited within 3-5 business days. I apologize for the inconvenience and have flagged this order type to our payments team to prevent recurrence. Please let me know if you have any other questions.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0007",
+        "split": "train",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "Refund for event tickets - event cancelled",
+            "body": "The concert I bought tickets for on your platform (order #TCK-5521) was officially cancelled by the venue last week. I still haven't received any refund or communication about it. This is very disappointing given how much the tickets cost.",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm very sorry for the lack of communication, that should never have happened after a venue cancellation, and I understand your frustration given the ticket price. I've confirmed the cancellation with the venue and processed a full refund for order #TCK-5521 to your original payment method, expected within 5-7 business days due to the ticketing processor's timeline. I've also escalated our notification gap internally so future cancellations trigger automatic customer alerts. Thank you for your patience, and I'm sorry this fell through the cracks.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0008",
+        "split": "train",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "Partial refund request for late delivery",
+            "body": "My order arrived 10 days after the guaranteed delivery date, and while I still want to keep the item, I feel I'm owed some compensation for the delay. Order number is 33012.",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you for your patience despite the delay, and I agree a 10-day delay past our guarantee warrants compensation. I've issued a partial refund of 25% of your order total for #33012 directly to your original payment method, which will post within 3-5 business days. I've also flagged the shipping carrier issue that caused this delay to our logistics team. We appreciate you sticking with us and hope the item works out well.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0009",
+        "split": "train",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "Need refund, gift didn't arrive in time",
+            "body": "I ordered a birthday gift with express shipping specifically so it would arrive by June 30th, but it's now July 5th and it still hasn't shipped. The occasion has passed and I no longer need it. Order #61870.",
+            "tone": "angry"
+        },
+        "agent_reply": "I sincerely apologize, missing a birthday deadline after paying for express shipping is exactly the failure we should be preventing. I've cancelled order #61870 before it ships and issued a full refund, including the express shipping fee, to your original payment method within 3-5 business days. I've also submitted feedback about this delay to our fulfillment team so we can prevent similar misses. I'm sorry we let you down for this occasion.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0010",
+        "split": "train",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "Where is my package? Order #5591",
+            "body": "My order was supposed to arrive three days ago according to the tracking page, but it still shows 'in transit' with no updates. Can you tell me what's going on?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for reaching out about order #5591, I checked with the carrier and your package is currently held at a regional sorting facility due to a volume backlog, but it's still moving. The updated estimated delivery is within the next 2 business days. I'll keep monitoring it on our end, and if it hasn't arrived by Friday, please reach back out and we'll explore replacement or refund options.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0011",
+        "split": "train",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "package stuck for a week now",
+            "body": "so my order has literally not moved in over a week the tracking just says label created and nothing since, i paid for 2 day shipping and its been way longer than that whats happening",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm sorry for the lack of movement, a stalled 'label created' status usually means the carrier hasn't physically scanned the package yet, which is a fulfillment error on our side. Since you paid for 2-day shipping and that promise clearly wasn't met, I've refunded your shipping fee immediately and am reshipping your order today with expedited shipping at no extra cost. You'll receive a new tracking number within a few hours. I'm sorry for the inconvenience and appreciate your patience.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0012",
+        "split": "train",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "International order delayed at customs",
+            "body": "Hi, my order #22987 shipped internationally two weeks ago and the tracking shows it's stuck in customs. Is there anything you can do, or should I just wait? I'm not in a huge rush but wanted to check.",
+            "tone": "polite"
+        },
+        "agent_reply": "Thanks for your patience with this one, customs holds for international shipments can unfortunately take 1-3 weeks depending on the destination country's processing times, and it's largely outside our carrier's control. I've reached out to our logistics partner to confirm order #22987 has no outstanding documentation issues on our end, so it should clear once customs processes it. I'll monitor it and reach out proactively if there's any change or if it stalls further. Thanks again for understanding the international shipping timelines.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0013",
+        "split": "train",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "Delivery delayed and I need it for a trip",
+            "body": "I ordered hiking boots for a trip that starts this Saturday, and the estimated delivery date has now pushed back twice. Order #40021. Is there any way to guarantee it arrives before Saturday, or should I look elsewhere?",
+            "tone": "confused"
+        },
+        "agent_reply": "I understand the pressure with your trip approaching, let me be straightforward with you: given the current carrier delays on order #40021, I can't guarantee arrival by Saturday. To make sure you're not left without boots, I'm upgrading your shipment to overnight at no cost, which should get it to you by Friday, but I'd also recommend having a backup plan just in case. If it doesn't arrive in time, we'll fully refund the order. Let me know if you'd like me to also cancel and refund now instead.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0014",
+        "split": "train",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "tracking says delivered but nothing here",
+            "body": "the tracking number for order 71265 says delivered yesterday afternoon but there is nothing on my porch or with my neighbors i checked everywhere this is so frustrating",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm sorry for this stressful situation, a 'delivered' status with nothing on hand is concerning and I want to get this fixed quickly. I've filed a claim with the carrier for order #71265 and, without waiting on their investigation, I'm sending a free replacement out today with tracking. If the original package turns up later, no action is needed on your part. I'll follow up once your replacement ships.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0015",
+        "split": "train",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "Question about delayed order",
+            "body": "order 88213 hasnt arrived yet not sure whats going on with it can you check",
+            "tone": "confused"
+        },
+        "agent_reply": "Happy to check on that for you. I looked up order #88213 and it's currently showing an updated delivery estimate of 2 days from now due to a regional weather delay affecting the carrier network. There's no action needed on your end, it should arrive on schedule now. If it doesn't show up by then, just reply here and I'll investigate further or arrange a resolution.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0016",
+        "split": "train",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "Multiple delays on same order, losing patience",
+            "body": "This is the third email I've sent about order #10456. First it was delayed a week, then another five days, and now the tracking hasn't updated in four days. At this point I just want to know honestly whether this package is coming or not.",
+            "tone": "angry"
+        },
+        "agent_reply": "I completely understand your frustration after multiple delays with no clear answers, that's not acceptable and I want to give you a straight answer. I've contacted the carrier directly and confirmed your package for order #10456 is physically at a hub near your city and scheduled for delivery within 48 hours, this time with a confirmed scan. As a gesture for the repeated delays, I've also refunded your shipping cost in full. If it isn't delivered within that window, I'll personally arrange a full refund or reshipment, whichever you prefer.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0017",
+        "split": "train",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "Split shipment - one box missing",
+            "body": "My order #55810 came in two boxes since some items were out of stock. I received one box today but the tracking for the second one hasn't updated in five days. Could you check on the status of the second package?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for the update on the first box arriving safely. I checked the second shipment for order #55810 and it's currently delayed at a sorting facility, with a new estimated delivery of 3 business days from now. I'll keep an eye on it, and if there's no movement within that window, I'll ship a fresh replacement of those remaining items at no cost to you. Thanks for your patience while we sort out the split shipment.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0018",
+        "split": "train",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "Delayed order but not urgent",
+            "body": "Just wanted to flag that order #29477 seems to be running a bit behind schedule based on the tracking page. No rush on my end, just curious what's causing it.",
+            "tone": "polite"
+        },
+        "agent_reply": "Thanks for the heads up, and no worries at all. Looking at order #29477, the slight delay is due to higher-than-usual volume at the carrier's regional hub this week, but it's still moving and expected within 2-3 extra days. Nothing needed from you, it should arrive without further issue. Appreciate your patience and for letting us know casually rather than worrying.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0019",
+        "split": "train",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "Can't log into my account",
+            "body": "I've tried logging in several times today but keep getting an 'invalid credentials' error even though I'm sure my password is correct. I haven't changed anything recently. Can you help me regain access?",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm sorry for the trouble accessing your account. This error usually happens after a security update flags repeated failed attempts, which can temporarily lock the password check even with correct credentials. I've sent a password reset link to your registered email, please use that to set a new password and try logging in again. Let me know if the reset email doesn't arrive within a few minutes so I can resend it.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0020",
+        "split": "train",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "two factor code never arrives",
+            "body": "every time i try to log in it says a code was sent to my phone but i never get a text ive waited 20 minutes multiple times this has been going on for two days now and i cant get into my account at all",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm sorry this has locked you out for two full days, that's a serious inconvenience and I want to get you back in right away. I've checked your account and see the 2FA texts are failing to deliver due to a carrier routing issue on our SMS provider's side, so I've temporarily switched your account to email-based verification instead. Please try logging in now and you should receive the code via email within a minute. I've also flagged your number to our engineering team to fix the underlying SMS delivery problem.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0021",
+        "split": "train",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "Forgot password, reset link not working",
+            "body": "I requested a password reset link twice but when I click it, the page says the link has expired even though I clicked it right away. Could you help me troubleshoot this?",
+            "tone": "confused"
+        },
+        "agent_reply": "Thanks for letting me know, this can happen if the reset link was opened by an email security scanner before you clicked it, which invalidates the token. I've manually generated a new reset link and sent it to you, please try clicking it directly from your inbox app rather than a preview pane. If it still shows as expired, let me know and I can reset your password manually after verifying your identity.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0022",
+        "split": "train",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "Account locked after too many attempts",
+            "body": "I got locked out of my account after trying my password a few times, I think I was mixing it up with another site's password. Is there a way to unlock it without waiting 24 hours?",
+            "tone": "polite"
+        },
+        "agent_reply": "No problem, I can help speed this up. I've manually unlocked your account and sent a password reset link to your email so you can set a fresh password now rather than waiting out the lockout timer. Once reset, I'd also recommend using a unique password for this account to avoid future mix-ups. Let me know once you're back in, or if you run into any issues with the reset link.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0023",
+        "split": "train",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "cant log in on phone but works on laptop",
+            "body": "weird issue, i can log into my account fine on my laptop but on the mobile app it just spins and then says something went wrong, tried reinstalling too, no luck",
+            "tone": "confused"
+        },
+        "agent_reply": "Thanks for troubleshooting on your end already, that helps narrow it down. Since it works on the laptop but not the app, this is likely an app-side caching issue rather than an account problem. Could you try clearing the app's cache in your phone's settings (not just reinstalling), and if that doesn't work, let me know your phone's OS and app version so I can check for a known compatibility bug. In the meantime, the laptop and mobile browser versions should work fine as a workaround.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0024",
+        "split": "train",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "Email address changed, can't access old account",
+            "body": "I recently changed my email with my employer, and now I can't log into my account because it's tied to the old email that no longer exists, so I can't receive any reset links either. What are my options?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for explaining the situation clearly, this is a common issue and we can resolve it without needing access to the old inbox. To verify your identity and update the account email, I'll need you to confirm your full name, billing zip code, and the last four digits of the payment method on file. Once verified, I'll update your account to your new email address so you can log in and reset your password normally. Just reply with those details whenever you're ready.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0025",
+        "split": "train",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "Security question won't accept my answer",
+            "body": "I'm trying to recover my account through the security question flow but it keeps saying my answer is incorrect, even though I'm positive it's right. This is really annoying.",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I understand how annoying that is, especially when you're confident in the answer. Security question matching can be case-sensitive or affected by extra spaces, so small formatting differences might be causing the mismatch. Rather than keep guessing, I can verify your identity another way, using your billing details or a photo ID, so let me know which you'd prefer and I'll get your account access restored today.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0026",
+        "split": "train",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "Suspicious login alert, can't get back in",
+            "body": "I got an email saying there was a login attempt from another country, so I tried to change my password immediately, but now the site says my account is temporarily suspended for security review. I'm worried someone hacked me.",
+            "tone": "confused"
+        },
+        "agent_reply": "Thank you for acting quickly, that instinct was the right one. The temporary suspension is an automatic protective measure triggered by the suspicious login attempt, not a sign that your account was actually compromised. I've reviewed the activity log and confirmed the suspicious attempt was blocked before any access was granted, so your data is safe. I'm lifting the suspension now and sending you a secure reset link so you can set a new password and log back in.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0027",
+        "split": "train",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "quick login question",
+            "body": "hey does your site support logging in with google i keep having to reset my password and its annoying",
+            "tone": "neutral"
+        },
+        "agent_reply": "Good question! Yes, we do support signing in with Google. You can link it by going to Account Settings > Security > Connected Accounts, then selecting Google and confirming with your Google credentials. Once linked, you'll be able to log in with a single click instead of managing a separate password. Let me know if you run into any trouble setting it up.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0028",
+        "split": "train",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Unrecognized charge on my statement",
+            "body": "I see a charge of $19.99 from your company on my credit card statement, but I don't recall ever signing up for anything. Can you tell me what this is for?",
+            "tone": "confused"
+        },
+        "agent_reply": "Thanks for flagging this, I want to help you get clarity right away. Looking up the charge, it's tied to a trial subscription that was started using this email address on our partner site three weeks ago, which auto-converted to a paid plan. Since you don't recall signing up, I've cancelled the subscription and refunded the $19.99 charge in full. Please let me know if you'd like me to also review your account for any other unfamiliar activity.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0029",
+        "split": "train",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Billed for a plan I never upgraded to",
+            "body": "My account was charged $89 for the 'Pro' plan, but I've always been on the $29 'Basic' plan and never requested an upgrade. This needs to be corrected immediately, I can't afford an unexpected $89 charge.",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm very sorry for this unexpected charge, especially given the financial impact it caused. I've reviewed your account and found the upgrade was triggered by a bug in our plan-selection flow, not any action you took. I've reverted your account back to the Basic plan and refunded the full $89 difference to your card, which should post within 3-5 business days. I've also reported this bug to our engineering team so it doesn't happen to other customers.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0030",
+        "split": "train",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Tax charged incorrectly on invoice",
+            "body": "Hi, I noticed invoice #INV-3321 includes sales tax, but our organization is tax-exempt and I submitted our exemption certificate last month. Could you please correct this invoice?",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you for the reminder, and I apologize that your exemption certificate wasn't applied in time for this invoice. I've located your certificate on file and confirmed it's valid, so I've issued a corrected invoice #INV-3321 without sales tax and refunded the tax amount charged. I've also updated your account so future invoices automatically reflect your tax-exempt status. Please let us know if you need the corrected invoice re-sent in a specific format.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0031",
+        "split": "train",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Currency conversion seems off",
+            "body": "I was charged in USD but the amount converted to my local currency doesn't match what your pricing page displayed. It's about 8% higher than expected. Can someone explain this discrepancy?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for the detailed question, currency discrepancies like this are usually due to your card issuer applying their own foreign transaction fee and exchange rate on top of the USD amount we charge, rather than an error on our end. I've double checked and confirmed we only billed the exact USD price shown on our pricing page. I'd recommend checking with your bank about their conversion fee for this specific transaction, but if you'd like, I can also share our exact USD charge amount and date for their reference.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0032",
+        "split": "train",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "charged twice this month somehow",
+            "body": "so i got billed on the 1st like normal but then again on the 15th for the same amount not sure why thats happened before to a friend of mine too can u check my account",
+            "tone": "confused"
+        },
+        "agent_reply": "Thanks for flagging this, let me take a look. I checked your billing history and confirmed there were indeed two charges this month, the second one was triggered by an accidental manual re-run on a failed payment retry that had actually already succeeded. I've refunded the duplicate charge from the 15th in full, expected within 3-5 business days. I'm also passing this along to our billing team since it seems to be affecting more than one account.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0033",
+        "split": "train",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Invoice missing, need for tax purposes",
+            "body": "I need a proper invoice for my June payment for tax filing purposes, but I only see a generic receipt in my account. Could you send me a formal invoice with your company's tax ID included?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Happy to help with that, formal invoices are important for tax records. I've generated a detailed invoice for your June payment, including our company tax ID and a full itemized breakdown, and sent it to your email on file. If your accountant needs any additional fields such as a purchase order number, just let me know and I'll update it accordingly. Please reach out if you need invoices for other months as well.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0034",
+        "split": "train",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Disputing annual charge, thought it was monthly",
+            "body": "I was charged $240 for an annual plan, but I distinctly remember selecting monthly billing when I signed up. This is a significant amount I wasn't prepared for and I'd like it reversed and switched to monthly.",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I understand how unsettling an unexpected $240 charge can be, and I'm sorry for the confusion. I've reviewed your signup record and while our system shows annual billing was selected at checkout, I recognize our billing toggle can be easy to misread, so as a one-time accommodation I've refunded the annual charge and switched your account to monthly billing at $22/month going forward. You'll be billed the prorated monthly amount on your next cycle. Let me know if this works for you.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0035",
+        "split": "train",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Late fee applied unfairly",
+            "body": "I was charged a $15 late fee, but my payment method on file was valid and had sufficient funds. I don't understand why it failed. Could you look into removing this fee?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for bringing this to our attention, let me investigate. I found that your card's expiration date had actually updated a day before the charge attempt, causing the payment to fail even though the card itself was still active, a timing issue rather than any fault of yours. I've waived the $15 late fee and successfully re-processed your payment with your updated card details. Your account is now current, and I've noted this account to avoid similar timing issues going forward.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0036",
+        "split": "train",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Charged after free trial cancellation attempt",
+            "body": "I tried to cancel my free trial through the app before it ended but got an error message, and now I've been charged the full subscription price. This feels like a bait and switch and I'm quite upset about it.",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm sorry for the error blocking your cancellation attempt and for the resulting charge, that's a frustrating and unfair situation to be in. I've verified there was indeed a known glitch in the app's cancellation flow around that time, so I've refunded the full subscription charge and cancelled your account effective immediately with no further billing. I understand the trust impact here, and I want to assure you this wasn't an intentional bait and switch; our engineering team has since fixed that cancellation bug. Please let me know if there's anything else I can do to make this right.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0037",
+        "split": "train",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "Dark mode please!",
+            "body": "I use your app late at night a lot and the bright white interface really strains my eyes. Any chance you'll add a dark mode option in a future update?",
+            "tone": "polite"
+        },
+        "agent_reply": "Thanks so much for the suggestion, dark mode is one of our most requested features and I completely understand the eye strain concern for late-night use. I've added your vote to our feature request tracker for dark mode, which our product team reviews regularly when planning updates. While I can't promise a specific release date, I'll make sure your feedback is included in that discussion. In the meantime, some users find reducing screen brightness or using your device's night mode filter helps a bit.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0038",
+        "split": "train",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "Export to CSV option needed",
+            "body": "Our team needs to pull data out of your platform regularly for reporting, but right now the only option is a PDF export which isn't great for data analysis. Could you add a CSV or Excel export option?",
+            "tone": "neutral"
+        },
+        "agent_reply": "That's a great point, CSV export would definitely make data analysis workflows much smoother than parsing PDFs. I've submitted this as a formal feature request to our product team, noting your use case around team reporting, which strengthens the priority case. There's no committed timeline yet, but export functionality is on our roadmap discussion list. I'll follow up if I hear any updates on when this might ship.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0039",
+        "split": "train",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "integration with slack would be huge",
+            "body": "would love it if this could send notifications to slack instead of just email, half my team doesnt check email that often but were in slack all day",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for the suggestion, a Slack integration is a really common ask from teams with a similar workflow to yours. I've logged this request with our product team and included your context about email versus Slack usage, which helps illustrate real-world impact. We don't have a Slack integration live yet, but it's actively being discussed for an upcoming roadmap cycle. I'll keep this ticket noted so I can update you if it moves forward.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0040",
+        "split": "train",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "Bulk editing for multiple items at once",
+            "body": "Right now I have to edit each item in my inventory one at a time, which is really slow when I need to update pricing across hundreds of products. Is there any way to select multiple items and edit them together?",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I hear you, editing hundreds of items one by one is a real productivity drain, and I'm sorry the platform doesn't support this yet. Bulk editing has come up from other inventory-heavy users too, so I've submitted your feedback with specifics about the pricing use case to strengthen the request. As a temporary workaround, our CSV import tool can let you update multiple items' pricing at once if you export, edit, and re-upload, happy to walk you through that if it'd help in the meantime.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0041",
+        "split": "train",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "Custom notification schedule",
+            "body": "I'd love the ability to set quiet hours so notifications don't come through overnight. Right now I get pinged at 3am sometimes which isn't great for sleep.",
+            "tone": "polite"
+        },
+        "agent_reply": "That's a very reasonable request, nobody wants 3am notifications disrupting their sleep. I've added your request for customizable quiet hours to our feature tracker, and I've noted the specific pain point about overnight alerts to help prioritize it. In the meantime, you can mute notifications entirely during set hours using your phone's built-in Do Not Disturb schedule as a workaround. I'll let you know if quiet hours functionality gets added to our roadmap.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0042",
+        "split": "train",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "API access for our internal tools",
+            "body": "We'd like to build a small internal dashboard pulling data from our account automatically instead of manually exporting reports every week. Do you offer any kind of API for this, and if not, is it planned?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Great question, and this sounds like a solid use case for automation. Currently we don't have a public API available, but it is one of the top items being evaluated by our product team for enterprise accounts. I've logged your specific need around automated weekly reporting as supporting context for that discussion. If an API becomes available, accounts like yours with a clear internal use case will likely be prioritized for early access, so I'll flag your account for that when the time comes.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0043",
+        "split": "train",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "more color options for themes",
+            "body": "the blue theme is fine but it would be cool to have more colors to choose from just a small thing but would be nice",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for the suggestion, small personalization touches like additional theme colors do add up to a better experience. I've logged this as a minor UI enhancement request with our design team. It's a lower-effort addition compared to some other requests in our queue, so there's a reasonable chance it could be included in a future visual refresh. I'll keep this noted and update you if theme color options are added.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0044",
+        "split": "train",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "Offline mode for the mobile app",
+            "body": "I travel a lot for work and often lose signal, it would be really helpful if the app could let me view and edit my notes offline and then sync once I'm back online. Right now it just shows a blank error screen with no connection.",
+            "tone": "frustrated"
+        },
+        "agent_reply": "That blank error screen sounds like a poor experience, especially given how often you're traveling without reliable signal. Offline mode with sync-on-reconnect is a substantial feature that our mobile team is aware is a gap, and I've added your travel-specific use case to the request to help illustrate the real-world need. It's a bigger technical undertaking so I can't promise a timeline, but I'll make sure this feedback reaches the mobile team directly. In the meantime, I'd recommend pre-loading key notes before you travel where possible to reduce the impact.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0045",
+        "split": "train",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "idea: two step approval for team purchases",
+            "body": "our finance team wants a way for purchases over a certain amount to need a second approval before going through right now anyone with access can just buy stuff which makes accounting a headache",
+            "tone": "neutral"
+        },
+        "agent_reply": "That's a smart process control to want in place, and I understand the accounting headache without it. Approval workflows for spend thresholds are a common enterprise request, so I've submitted this with the specific detail about needing a configurable dollar threshold and second approver. This type of governance feature is typically prioritized for business and enterprise tier accounts, so I've also flagged your account type to help with prioritization. I'll follow up if this feature enters development.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0046",
+        "split": "train",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "Please cancel my subscription",
+            "body": "I'd like to cancel my monthly subscription effective immediately. I haven't been using the service much and don't want to keep getting charged. Please confirm once it's done.",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for letting us know, I've gone ahead and cancelled your subscription effective immediately, so you won't be charged again going forward. You'll retain access to your account until the end of the current billing period you've already paid for. I've sent a confirmation email for your records, and if you ever decide to come back, your data will be saved for 30 days. We're sorry to see you go and appreciate the time you spent with us.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0047",
+        "split": "train",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "trying to cancel but cant find the button",
+            "body": "ive looked everywhere in the settings menu and there is no cancel option i just want to stop my membership please help",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm sorry the cancellation option was hard to find, that shouldn't be the case and I want to make this easy for you. I've cancelled your membership on our end effective today, so no further charges will occur, and you'll have access through the remainder of your current paid period. For future reference, the option is normally under Account > Membership > Manage Plan, but I've also passed feedback to our design team about its visibility. You'll receive a confirmation email shortly.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0048",
+        "split": "train",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "Cancelling due to switching to a competitor",
+            "body": "We've decided to move to a different provider that better fits our team's needs, so please cancel our enterprise contract. Could you also let me know the process for exporting our data before the account closes?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for letting us know, and I appreciate you sharing the reason for the switch, it helps us improve. I've initiated the cancellation of your enterprise contract, which will be effective at the end of your current term as outlined in your agreement. For data export, you can use the Account > Data Export tool to download a full archive in CSV format, and I'd recommend doing this before your account closes to ensure nothing is missed. If you need any help with the export process, just let me know.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0049",
+        "split": "train",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "Want to cancel but keep my data",
+            "body": "I need to cancel my plan for now due to budget cuts, but I really don't want to lose all my saved projects. Is there a way to pause instead, or will cancelling delete everything?",
+            "tone": "confused"
+        },
+        "agent_reply": "Great question, and good news, cancelling does not immediately delete your data. Your projects will be safely retained for 90 days after cancellation in case you want to return. If pausing rather than fully cancelling would suit your budget situation better, we also offer an account pause option that stops billing for up to 3 months while keeping full data access, just let me know which option you'd prefer and I'll set it up accordingly.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0050",
+        "split": "train",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "CANCEL NOW I mean it",
+            "body": "i have asked twice already to cancel and i am still being charged this is honestly unacceptable at this point i want this done today and i want confirmation in writing",
+            "tone": "angry"
+        },
+        "agent_reply": "I sincerely apologize that your previous cancellation requests weren't processed, that's a serious failure on our part and I completely understand your anger. I've personally cancelled your account effective immediately and confirmed there are no further scheduled charges. I've also refunded the most recent charge that shouldn't have occurred given your earlier requests. You'll receive written confirmation to this email within the next few minutes, and I'm escalating the earlier missed cancellations to our team lead for review.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0051",
+        "split": "train",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "Cancel one seat, not the whole team plan",
+            "body": "One of our employees is leaving the company, so we need to remove her seat from our team plan, but we want to keep the rest of the team's access active. How do I do this without cancelling everything?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for the clear explanation, this is easy to handle without affecting the rest of your team. I've removed the departing employee's seat from your team plan, and your remaining seats and billing will continue uninterrupted. Your next invoice will reflect the adjusted seat count and prorated credit for the remainder of this billing cycle. Let me know if you'd like to add a replacement seat for a new hire whenever that happens.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0052",
+        "split": "train",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "Cancelling - service didn't work for my use case",
+            "body": "I signed up hoping this would help manage my freelance invoicing, but it turns out the tool is really built for larger teams and doesn't fit what I need as a solo user. I'd like to cancel and, if possible, get a partial refund since I'm only a week into the billing cycle.",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you for the honest feedback about the fit, that's genuinely helpful for us to hear. I've cancelled your subscription effective immediately, and since you're only a week into this billing cycle, I've issued a prorated refund for the remaining time, which will post within 3-5 business days. If you're looking for something more freelancer-focused, I'm also happy to suggest a couple of tools better suited to solo invoicing if that would help. Wishing you the best with your freelance work.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0053",
+        "split": "train",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "How do I cancel my free trial before it charges me",
+            "body": "My free trial ends in 2 days and I don't want to be charged, but I can't find clear instructions on how to cancel before that happens. Can you walk me through it or just cancel it for me?",
+            "tone": "confused"
+        },
+        "agent_reply": "Happy to help before the trial converts. I've gone ahead and cancelled your trial on our end, so you will not be charged when it would have ended in 2 days. You'll still have access to explore the features until the trial period naturally expires. If you decide you'd like to subscribe in the future, you can always sign up again from your account page. Let me know if you have any other questions before then.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0054",
+        "split": "train",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "Cancel + refund + also a complaint about support wait times",
+            "body": "I want to cancel my account, I've been trying to get through to support for two weeks about a bug and nobody responded, so I'm done. On top of that, please refund this month's charge since I couldn't even use the feature I was having trouble with.",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm truly sorry for the two-week silence on your bug report, that's well below the response standard we aim for and I understand why you're frustrated enough to leave. I've cancelled your account effective immediately and refunded this month's charge in full given the unresolved issue you experienced. I've also escalated the lack of response on your original bug ticket to our support management team for review, since that shouldn't have happened. If you're open to it, I'd still like to understand what the bug was in case it helps us fix things for other users.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0055",
+        "split": "train",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "Very disappointed with recent update",
+            "body": "The latest app update completely reorganized the menu layout without any warning, and now I can't find basic features I used daily. It feels like the app was redesigned for looks rather than usability.",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm sorry the new layout disrupted your daily workflow, that's a real cost even if the update was well-intentioned. I hear your point about usability being sidelined for aesthetics, and I want you to know that feedback is being shared directly with our design team. In the meantime, if you let me know which specific features you're struggling to locate, I can point you to their new spots or suggest workarounds. We're also collecting feedback like yours for a possible menu adjustment in an upcoming release.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0056",
+        "split": "train",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "Rude customer service experience",
+            "body": "I spoke with one of your agents yesterday over chat and honestly the tone was dismissive and unhelpful, I felt rushed off the conversation without my issue actually being resolved. This isn't the kind of service I expect from a company I've been loyal to for years.",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm truly sorry for how that interaction made you feel, especially after years of loyalty, that's not the standard we hold ourselves to and I want to personally make this right. I'd like to look into the original issue you raised and resolve it properly this time, could you let me know what the underlying problem was so I can address it directly? I'm also flagging this interaction to our support quality team for review and coaching. Thank you for giving us the chance to do better.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0057",
+        "split": "train",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "App keeps crashing during checkout",
+            "body": "Every time I try to complete a purchase, the app crashes right at the payment screen. I've tried three times now and I'm getting worried my card might get charged without the order going through.",
+            "tone": "confused"
+        },
+        "agent_reply": "I completely understand the worry about a charge without a completed order, let me set your mind at ease and get this fixed. I've checked your account and confirmed no charges or partial orders were created from those crashed attempts, so your card is safe. This crash is a known issue affecting a subset of users on a recent app version, and our engineering team is working on a fix expected in the next release. In the meantime, I'd recommend completing your purchase through our website instead, which isn't affected by this bug.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0058",
+        "split": "train",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "Product quality has gone downhill",
+            "body": "I've been a customer for over 5 years, and the last two orders have felt noticeably lower quality compared to what I used to receive, materials feel cheaper and stitching is uneven. I wanted to flag this before deciding whether to keep ordering.",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for your years of loyalty and for taking the time to share this honestly rather than just walking away. A shift in material or stitching quality is exactly the kind of feedback our quality assurance team needs, and I'm passing your comments along directly with reference to your recent orders. If you still have the two orders, I'd also like to send you a replacement of a current batch at no cost so you can compare and let us know if it's improved. We genuinely don't want to lose a long-time customer over this.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0059",
+        "split": "train",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "Website is impossible to use on mobile",
+            "body": "trying to browse on my phone and half the buttons dont even work, the menu overlaps with the text, its basically unusable, how has this not been fixed yet",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm sorry for the frustrating mobile experience, overlapping menus and unresponsive buttons are clearly not acceptable and I understand your annoyance that it's persisted. Could you let me know which phone model and browser you're using, that will help our team pinpoint the specific rendering issue you're hitting. I've already flagged this as a priority bug report to our web team given the severity you're describing. In the meantime, our mobile app tends to be more stable if that's a workable option for you.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0060",
+        "split": "train",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "Package arrived poorly packaged, item damaged",
+            "body": "The item itself is fine but the box was crushed and taped together oddly, like it had already been opened and repacked by someone before it reached me. It's a bit unsettling honestly.",
+            "tone": "confused"
+        },
+        "agent_reply": "That does sound unsettling, and I want to reassure you we take packaging integrity seriously. It's possible the box was damaged and re-taped by the carrier during transit rather than tampered with intentionally, but I understand why that's not immediately comforting. Since the item itself is undamaged, would you like a replacement shipped in fresh packaging for peace of mind, or a partial refund instead? I've also reported this packaging condition to our shipping team to investigate with the carrier.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0061",
+        "split": "train",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "Ongoing issue never fully resolved",
+            "body": "This is my fourth email about the same recurring bug in my dashboard, every time I get told it's fixed but within a few days it comes back. I'm losing confidence that this will ever actually be solved and I'm considering switching platforms entirely.",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm sorry this has dragged on through four separate tickets without a lasting fix, that pattern of temporary patches is exactly the kind of experience that erodes trust, and I take your frustration seriously. I'm escalating this directly to our senior engineering team rather than the standard support queue, since repeated recurrence suggests a root cause hasn't been addressed yet. I'll personally stay on this ticket and follow up with you once engineering confirms the actual underlying fix, not just another workaround. Thank you for giving us one more chance to get this right.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0062",
+        "split": "train",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "Misleading advertisement",
+            "body": "The ad I clicked on promised a discount that wasn't applied at checkout, I feel like this was false advertising and I'd like an explanation.",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm sorry for the mismatch between the ad and your checkout experience, that's a legitimate concern and I want to look into it properly. Could you share the link or a screenshot of the ad you saw, along with roughly when you saw it? That will help me check whether it was an expired promotion that wasn't updated in time, or an error in how the discount code was applied. Once I know the details, I'll make sure you receive the discount you were promised, either applied retroactively or as a credit.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0063",
+        "split": "train",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "Thank you for the amazing support last week",
+            "body": "I just wanted to say the agent who helped me last week with my shipping issue went above and beyond, she was patient, clear, and actually solved my problem on the first try. It really made my day and I wanted that to be known.",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you so much for taking the time to share this, it genuinely means a lot to hear! I'll make sure this kind feedback is passed directly to her and her manager so it's recognized properly. It's wonderful to know the interaction not only solved your issue but made your day too. Please don't hesitate to reach out again if you ever need anything else.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0064",
+        "split": "train",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "Love the new update!",
+            "body": "Just wanted to say the new dashboard redesign is fantastic, everything feels so much faster and more intuitive now. Great work to whoever's been building this.",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you for the wonderful feedback, this really made our day! I'll be sure to pass your kind words along to our product and design team who worked hard on the redesign. It's great to hear the improved speed and intuitiveness are landing well with real users like you. If you ever have more thoughts on features you'd like to see next, we'd love to hear them.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0065",
+        "split": "train",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "Great experience with my return",
+            "body": "I wasn't sure how easy returns would be, but the process was seamless start to finish, label printed instantly, refund processed within days. Just wanted to let you know it left a great impression.",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for sharing this, it's great to hear the return process worked smoothly for you from start to finish. We put a lot of effort into making returns painless, so feedback like this confirms it's working as intended. I'll pass this along to our operations team as a positive example. We really appreciate you taking the time to let us know, and we're glad you'll continue shopping with us.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0066",
+        "split": "train",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "just wanted to say thanks",
+            "body": "honestly didnt expect much from customer support these days but you guys actually helped fast and it worked first try appreciate it",
+            "tone": "neutral"
+        },
+        "agent_reply": "That really means a lot, thank you for taking the time to say so! I'm glad we could resolve things quickly and get it right on the first attempt, that's exactly the experience we aim for. I'll share your kind words with the team. If anything else comes up down the line, don't hesitate to reach out.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0067",
+        "split": "train",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "Impressed by your accessibility features",
+            "body": "As someone who relies on screen readers, I wanted to commend your team for how well the app is built with accessibility in mind, it's rare to find a product this thoughtfully designed. Thank you for taking this seriously.",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you so much for this feedback, it truly matters to us and I'm glad the accessibility work is making a real difference for you. I'll pass this directly along to our accessibility and product teams, who put significant effort into these considerations. Knowing it's genuinely helping users like you is the best kind of validation for that work. Please let us know if you ever spot an area where we can improve further.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0068",
+        "split": "train",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "Shoutout to your shipping speed",
+            "body": "I ordered on a Monday expecting the usual week-long wait but it arrived Wednesday morning, genuinely impressed with how fast that was. Just wanted to give credit where it's due.",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for the shoutout, that's fantastic to hear! We've been working hard on improving our fulfillment speed, so it's rewarding to know it translated into a real difference for your order. I'll share this feedback with our warehouse and logistics teams. Thanks again for taking a moment to let us know, and we hope your next order impresses just as much.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0069",
+        "split": "train",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "Appreciate the proactive delay notice",
+            "body": "I got an email letting me know my order might be a day late before I even had to ask, and it actually arrived on time anyway. Just wanted to say I appreciated the transparency either way.",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you for noticing and mentioning that, proactive communication is something we're actively trying to improve across all orders, so this feedback is a great confirmation it's working. I'm glad your order ended up arriving on time despite the heads-up. I'll pass your comments along to the team responsible for these notifications. We appreciate you taking the time to share this.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0070",
+        "split": "train",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "Your refund process was painless",
+            "body": "Wanted to send a quick note that my refund request last week was handled without any hassle, no long forms or waiting on hold, just a quick email exchange and it was done. Really appreciated the simplicity.",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for the kind note, I'm really glad the refund process felt straightforward and quick for you. We intentionally try to keep these interactions simple rather than bureaucratic, so it's great to hear that came through in your experience. I'll pass this positive feedback along to the refunds team. Thanks again for letting us know, and we're always here if you need anything else.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0071",
+        "split": "test",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "Refund for cancelled hotel booking through your site",
+            "body": "I booked a hotel through your travel portal and the property cancelled on their end due to overbooking. I've been told to contact you for the refund since I paid through your platform. Booking reference HB-6634.",
+            "tone": "neutral"
+        },
+        "agent_reply": "I'm sorry to hear the hotel cancelled your booking due to overbooking, that's frustrating especially when it's out of your control. I've confirmed the cancellation directly with the property for booking HB-6634 and processed a full refund to your original payment method, which should arrive within 5-7 business days given our travel partner's processing timeline. I've also flagged this property's overbooking pattern to our travel partnerships team. Please let me know if you need help rebooking alternative accommodations.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0072",
+        "split": "test",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "refund pls item broke after 2 days",
+            "body": "bought the headphones last week one side stopped working after like 2 days of normal use want a refund not a replacement since clearly the quality is bad",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm sorry to hear one side stopped working so quickly, that's definitely not the quality we expect from these headphones. Since you'd prefer a refund over a replacement, I've gone ahead and processed a full refund to your original payment method, expected within 3-5 business days. You're welcome to dispose of the faulty unit, no return shipping is required. I've also logged this as a quality issue with the manufacturer for further review.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0073",
+        "split": "test",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "Refund request for unused gift card",
+            "body": "My daughter received a gift card from your store for her birthday but she's decided she'd rather have cash to put toward a bigger purchase elsewhere. Is it possible to refund the gift card value back to whoever purchased it?",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you for reaching out about this, I understand wanting flexibility for a bigger purchase. Unfortunately our gift cards are non-refundable for cash by policy, since they're issued without a linked payment method to refund to, but they also don't expire, so she can use it anytime in the future for any purchase amount. If it would help, I'm also happy to check whether the balance can be transferred or combined with another gift card. Let me know how you'd like to proceed.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0074",
+        "split": "test",
+        "intent": "refund_request",
+        "customer_email": {
+            "subject": "Refund + I also never got the confirmation email + item was late anyway",
+            "body": "This whole order has been a mess. I never received an order confirmation, the item showed up 4 days late, and now that I've opened it I've decided I don't want it after all. I'd like a full refund and some explanation of what went wrong.",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm very sorry for how this entire order played out, missing a confirmation email, a late delivery, and then a purchase you've since decided against is a lot to deal with at once. I've processed a full refund to your original payment method, expected within 3-5 business days, and you're welcome to keep or donate the item, no return needed. Looking into your account, the confirmation email failed to send due to a system error at checkout, which I've flagged to our engineering team, and the late delivery was tied to a separate carrier delay in your region. I'm sorry for the compounded frustration and appreciate you giving us the chance to make it right.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0075",
+        "split": "test",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "Order hasn't shipped yet, 5 days past estimate",
+            "body": "I placed order #67231 over a week ago and it still shows 'processing' rather than 'shipped', which is 5 days past the estimate given at checkout. Can you tell me what's causing the hold up?",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I apologize for the delay, a 'processing' status this long usually means an item in your order was temporarily out of stock and awaiting restock confirmation. I checked order #67231 and can confirm the item is now back in stock and your order is scheduled to ship within 24 hours with expedited shipping at no extra charge to make up for the wait. You'll receive tracking as soon as it leaves our warehouse. Thank you for your patience while we sorted out the inventory issue.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0076",
+        "split": "test",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "delayed order, need by specific date for wedding",
+            "body": "i ordered decorations for a wedding happening in 10 days order 44902 tracking shows a delay of about a week which would make it arrive too late is there literally anything you can do",
+            "tone": "angry"
+        },
+        "agent_reply": "I completely understand the urgency with a wedding date on the line, and I'm sorry for the delay on order #44902. I've escalated this order for priority handling and switched the remaining shipping leg to expedited air transit at no cost, which should now arrive within 5 days, comfortably before your event. I'll personally track this order and reach out immediately if anything changes so you have time to adjust plans if needed. If it's helpful, I can also share the tracking link now so you can monitor it directly.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0077",
+        "split": "test",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "Missing item from delayed shipment",
+            "body": "My order finally arrived today after being delayed almost two weeks, but one of the three items I ordered is missing from the box. Order #29981. At this point I just want to know when I'll actually get everything.",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for your patience through the delay, and I'm sorry the missing item added to the trouble with order #29981. I've checked our warehouse records and confirmed the missing item was left out during packing rather than lost in transit, so I'm shipping it separately today via expedited shipping at no cost, expected within 2-3 business days. I'll send you the new tracking number as soon as it's available. Thanks again for bearing with us through this.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0078",
+        "split": "test",
+        "intent": "shipping_delay",
+        "customer_email": {
+            "subject": "just checking eta on my order",
+            "body": "hey no rush but wondering when order 15590 might show up its been a bit longer than the estimate but not a huge deal just curious",
+            "tone": "polite"
+        },
+        "agent_reply": "Thanks for checking in so patiently. I looked into order #15590 and it's currently about 2 days past the original estimate due to a minor routing delay at the carrier's hub, but it's actively moving and should arrive within the next 2 business days. No action needed on your end. Feel free to reach out again if it doesn't show up by then and I'll dig deeper.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0079",
+        "split": "test",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "Can't verify email to finish signup",
+            "body": "I signed up for an account but the verification email never arrived, even after requesting it three times. I checked spam too. I can't access any features until this is verified.",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm sorry for the trouble getting verified, that's a frustrating way to start using the account. I've manually verified your email address on our end, so you should now have full access without waiting on that email. I've also checked and found our verification emails were being delayed by a delivery issue with certain email providers, which our team is actively resolving. You're all set now, please let me know if you run into anything else while getting started.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0080",
+        "split": "test",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "App logs me out constantly",
+            "body": "Every few minutes the app just logs me out randomly, even in the middle of typing something, and I have to log back in over and over. This has been happening since yesterday and it's honestly making the app unusable.",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm sorry this has made the app unusable since yesterday, constant forced logouts mid-task is a serious disruption and I want to get this fixed quickly. This pattern matches a session-token bug affecting a specific app version that our engineering team is already investigating. As an immediate step, could you try fully logging out, then updating the app to the latest version before logging back in, that resolves it for most affected users. If the issue persists after updating, reply here and I'll escalate your case directly to engineering with your account details.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0081",
+        "split": "test",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "cant remember which email i signed up with",
+            "body": "i think i made an account a while back but not sure which of my emails i used, tried a couple and nothing worked can you check",
+            "tone": "confused"
+        },
+        "agent_reply": "No problem, this happens more often than you'd think. Could you share the names or approximate domains of the emails you might have used (like a work vs personal address), along with your full name and roughly when you think you signed up? With that, I can search our system for a matching account and let you know which email it's registered under so you can reset the password properly.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0082",
+        "split": "test",
+        "intent": "login_issue",
+        "customer_email": {
+            "subject": "Locked out after enabling 2FA on new phone",
+            "body": "I recently switched phones and set up two-factor authentication again, but now I'm locked out because my authenticator app on the old phone had the original codes and I no longer have access to it. I don't have backup codes saved either.",
+            "tone": "confused"
+        },
+        "agent_reply": "Thanks for explaining the situation clearly, losing 2FA access without backup codes is stressful but recoverable. Since I can't simply reset 2FA without verifying it's really you, I'll need you to confirm a few identity details, your full name, billing zip code, and the last four digits of your payment method on file. Once verified, I can manually disable the old 2FA device and let you set it up fresh on your new phone, and I'd strongly recommend saving backup codes this time in a safe place. Just reply with those details whenever ready.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0083",
+        "split": "test",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Refunded amount doesn't match what I paid",
+            "body": "I returned an item and got a refund, but the amount refunded is $12 less than what I originally paid. Order #38820. Can you explain the discrepancy?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for catching this discrepancy, let me clarify what happened with order #38820. The $12 difference reflects the original shipping fee, which per our return policy is non-refundable unless the return was due to our error, and in this case the item was returned for personal preference reasons. That said, since this policy wasn't clearly communicated at checkout, I've gone ahead and refunded the remaining $12 as a courtesy this time. I've also flagged our checkout messaging for improvement so this is clearer for future orders.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0084",
+        "split": "test",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "charged in a currency i didnt select",
+            "body": "i chose to pay in EUR at checkout but the charge on my statement shows USD with a bad conversion rate can this be fixed or refunded and redone properly",
+            "tone": "frustrated"
+        },
+        "agent_reply": "I'm sorry for the confusion around the currency mismatch, and I understand the frustration with an unfavorable conversion on top of it. I've reviewed the transaction and found a checkout display bug caused the currency selector to revert to USD without clearly notifying you, which is on us. I've refunded the full USD charge, and I'm processing a new charge in EUR at the rate shown when you originally selected it, so you won't be penalized for the error. I've also reported this checkout bug so it gets fixed for future customers.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0085",
+        "split": "test",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Question about proration on plan downgrade",
+            "body": "I downgraded my plan mid-cycle last week and I'm confused about how the proration credit was calculated, the number on my invoice doesn't match what I expected. Could you break down the math for me?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Happy to break this down for you. When you downgraded mid-cycle, we calculated a credit for the unused days on your old plan (11 days remaining at the old rate) and applied it against the new plan's prorated charge for the rest of the cycle, resulting in the net amount on your invoice. I've attached a detailed breakdown showing both calculations line by line so you can verify each figure. If anything still looks off after reviewing it, please let me know and I'll double-check with our billing team.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0086",
+        "split": "test",
+        "intent": "billing_dispute",
+        "customer_email": {
+            "subject": "Refused my payment method for no clear reason, then charged a decline fee?",
+            "body": "My card was declined at checkout even though I know it has funds and works everywhere else, then I noticed a $2 fee was still charged despite the failed transaction. This makes no sense and I want it explained and reversed.",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm sorry for both the confusing decline and the unexpected fee, that combination is understandably frustrating. Looking into it, your card was flagged by our fraud filter due to an unusual billing address mismatch, which caused the decline even though funds were available, and the $2 fee was a processing charge from your bank for the attempted transaction rather than something we imposed. I've reversed that fee as a courtesy since our fraud flag triggered it, and I've adjusted your billing address on file to prevent future false declines. Please let me know if you'd like to retry the payment now.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0087",
+        "split": "test",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "Would love a way to duplicate templates",
+            "body": "When I want to create a new project similar to an old one, I have to rebuild it from scratch every time. A 'duplicate' button for existing projects would save me a lot of time.",
+            "tone": "polite"
+        },
+        "agent_reply": "That's a great efficiency suggestion, having to rebuild similar projects from scratch each time is exactly the kind of repetitive work a duplicate feature should eliminate. I've logged this as a feature request with our product team, noting the specific template-reuse use case you described. While it's not currently available, this type of quality-of-life feature tends to be relatively quick to implement, so there's a reasonable chance it gets prioritized. I'll update you if it's added to an upcoming release.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0088",
+        "split": "test",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "multi language support for the interface",
+            "body": "a lot of my team speaks spanish as a first language and the interface being english only makes onboarding new folks harder than it needs to be any plans for other languages",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for sharing this, language accessibility can make a real difference in onboarding speed for teams like yours. Multi-language support, including Spanish, is something our product team has discussed as part of broader internationalization efforts, and I've added your specific onboarding pain point to that request to help build the case. We don't have a committed timeline yet, but I'll flag your account so you're notified if language options become available. In the meantime, some users find browser-based translation extensions a helpful stopgap for now.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0089",
+        "split": "test",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "Recurring invoices for repeat clients",
+            "body": "I bill several of the same clients every month and currently have to manually create each invoice from scratch. Could you add a recurring invoice feature that auto-generates and sends these on a schedule?",
+            "tone": "neutral"
+        },
+        "agent_reply": "This is a great suggestion and a very common need for freelancers and small businesses billing repeat clients. I've submitted a feature request for recurring/scheduled invoices, including your specific workflow of monthly repeat billing, which helps our product team understand the real use case. It's not available currently, but as a workaround in the meantime, you can duplicate a previous invoice as a template each month to save some manual entry time. I'll let you know if recurring invoicing gets added to the roadmap.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0090",
+        "split": "test",
+        "intent": "feature_request",
+        "customer_email": {
+            "subject": "Want granular permissions per team member, also the mobile app crashes on save",
+            "body": "Two things: first, I'd like the ability to set different permission levels for each team member instead of everyone having full access, and second, the mobile app has been crashing every time I try to save a project, which is a separate annoying issue but wanted to flag both while I had a moment.",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for flagging both, I'll address them separately since they're different types of issues. On granular permissions, that's a great enterprise-style feature request, and I've logged it with our product team, noting your interest in per-member access levels. On the mobile crash during save, that sounds like an active bug rather than a feature gap, so I've filed that with our mobile engineering team as a priority issue, could you let me know your phone model and app version so they can reproduce it faster? I'll keep you updated on both fronts as I hear back.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0091",
+        "split": "test",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "Cancel auto-renewal only, want to finish current term",
+            "body": "I don't want my plan to auto-renew next month, but I'd still like to use it for the remainder of this current billing period since I already paid for it. Can you just turn off auto-renew without cancelling immediately?",
+            "tone": "neutral"
+        },
+        "agent_reply": "Absolutely, that's an easy adjustment. I've turned off auto-renewal on your account while keeping your current plan active through the end of this billing period, so you'll retain full access until then with no further charges after. You won't need to do anything else, the account will simply not renew once the current term ends. Let me know if you change your mind before then and want to keep it going.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0092",
+        "split": "test",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "cancel my account im moving to a country you dont support",
+            "body": "just found out youre relocating for work to a country where this service isnt available so no point keeping the subscription please cancel and let me know about any refund for the remaining months i already paid annually",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thanks for letting us know, and congratulations on the move, even if it means losing you as a customer for now. Since your service isn't available in your new country, I've cancelled your account effective today and issued a prorated refund for the unused months remaining on your annual plan, which will post within 3-5 business days. If our service becomes available in your new location down the line, your account details will still be here whenever you'd like to return. Wishing you a smooth relocation.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0093",
+        "split": "test",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "trying to cancel keep getting retention offers instead",
+            "body": "ive clicked cancel like 4 times now and every time it just shows me another discount offer instead of actually letting me cancel, i dont want a discount i want to cancel",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm sorry the retention offers got in the way of what you actually asked for, that's not the experience we want to create and I understand the frustration of feeling stuck in a loop. I've cancelled your account directly on our end, effective immediately, bypassing the offer flow entirely. You won't be charged again, and you'll have access through the remainder of your current paid period. I've also shared this feedback about the cancellation flow with our product team since it clearly needs a straightforward exit option.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0094",
+        "split": "test",
+        "intent": "cancellation",
+        "customer_email": {
+            "subject": "Downgrade instead of full cancel?",
+            "body": "I was going to cancel entirely but actually I think I just want to drop down to the cheaper basic tier instead of losing access completely. Is that possible instead of a full cancellation?",
+            "tone": "polite"
+        },
+        "agent_reply": "Of course, that's a simple change and a great alternative to fully cancelling. I've downgraded your account to the Basic tier effective at the start of your next billing cycle, so you'll keep your current features until then with no interruption. Your next invoice will reflect the lower Basic tier pricing going forward. Let me know if you'd like this change to take effect immediately instead, with a prorated adjustment, rather than waiting for the next cycle.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0095",
+        "split": "test",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "Same issue reported, still no fix, and now billed again",
+            "body": "I reported a syncing bug last month that never got fixed, and now I've been billed for another month of a service that still doesn't fully work for me. I'm at the point of considering a chargeback if this isn't addressed properly.",
+            "tone": "angry"
+        },
+        "agent_reply": "I'm sorry the syncing bug is still unresolved and that you were billed again for a service not working as expected, I understand why a chargeback is on your mind and I want to prevent that by actually fixing this. I've refunded this month's charge given the ongoing issue, and I'm escalating the sync bug directly to our senior engineering team with your account details attached, rather than the general queue it may have sat in before. I'll personally follow up with a real update within 48 hours instead of leaving this open-ended. Thank you for giving us one more chance before escalating further.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "hard"
+        }
+    },
+    {
+        "id": "tk_0096",
+        "split": "test",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "Packaging seems wasteful",
+            "body": "I ordered one small item and it arrived in a huge box with excessive plastic padding, seems like a lot of unnecessary waste for something this small. Just wanted to raise this as feedback.",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for raising this, sustainable packaging is something we're actively trying to improve and feedback like yours helps prioritize it. I've passed your specific example along to our fulfillment and sustainability teams as a concrete case of oversized packaging for a small item. We're currently working on right-sizing our box options to better match item size, and comments like this help make the case for faster rollout. We appreciate you taking the time to raise this even though it wasn't a major issue for you personally.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0097",
+        "split": "test",
+        "intent": "complaint",
+        "customer_email": {
+            "subject": "Emails from you feel like spam now",
+            "body": "I get so many marketing emails from you daily that I've started ignoring everything from your company, including important account notices. Could you reduce the frequency or let me choose which types I want?",
+            "tone": "frustrated"
+        },
+        "agent_reply": "That's a fair complaint, and I'm sorry the volume of marketing emails has made it hard to notice the important ones. I've updated your email preferences to opt you out of general marketing and promotional emails while keeping essential account and order notifications active, so nothing critical gets missed. You can also manage these preferences anytime from the 'Email Settings' link at the bottom of any of our emails. Thanks for the honest feedback, it helps us calibrate our email frequency better overall.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    },
+    {
+        "id": "tk_0098",
+        "split": "test",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "Your team went above and beyond today",
+            "body": "I had a somewhat complicated issue involving a lost package and a wrong item, and the agent I spoke with stayed on the case until it was fully resolved instead of just closing the ticket halfway. Really appreciated the thoroughness.",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you so much for sharing this, it's wonderful to hear the agent stayed with you through the full resolution rather than closing things prematurely, that's exactly the standard we aim for on complex cases. I'll make sure this positive feedback reaches them directly along with their manager. Thank you for recognizing that extra effort, and please reach out anytime if you need anything else.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0099",
+        "split": "test",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "loving the new feature you added",
+            "body": "saw you added the bulk export thing i asked about a while back just wanted to say thanks for actually listening to feedback and building it",
+            "tone": "neutral"
+        },
+        "agent_reply": "Thank you for the kind words, and honestly, thank you for the original suggestion, feedback exactly like yours is what shaped that feature's priority. It's great to hear it's working well for you now that it's live. I'll pass your note along to the product team who built it, they always appreciate hearing when a shipped feature lands well. Feel free to keep the suggestions coming, we're listening.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "easy"
+        }
+    },
+    {
+        "id": "tk_0100",
+        "split": "test",
+        "intent": "praise",
+        "customer_email": {
+            "subject": "Compliment on how you handled my refund plus a bug I noticed",
+            "body": "First, thank you for how quickly my refund was processed last week, genuinely painless. Separately, I noticed a small visual glitch where the total price flickers oddly on the checkout page, not urgent but figured I'd mention it since I was already writing in.",
+            "tone": "polite"
+        },
+        "agent_reply": "Thank you so much for the kind words about the refund process, I'm glad it was quick and painless, and I'll pass that along to the team. On the checkout flicker, thanks for flagging it even though it wasn't urgent, that's genuinely helpful, I've filed a bug report with our web team including the checkout page detail you mentioned so they can investigate the rendering issue. It's always appreciated when customers take the time to mention small things like this alongside the positive feedback. Let us know if you spot anything else.",
+        "meta": {
+            "generated_by": "synthetic",
+            "difficulty": "medium"
+        }
+    }
+]
